@@ -1,0 +1,3 @@
+SELECT MAX(startTime) AS max_time
+FROM prod-468420.cleaned.ringcentral
+WHERE startDate>=DATE_ADD(CURRENT_DATE(), INTERVAL -1 DAY)
